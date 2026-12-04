@@ -31,6 +31,11 @@ yarn-error.log*
 # Local environment files (keep .env.example tracked)
 .env
 .env*.local
+.dev.vars*
+
+# OpenNext / Wrangler build output
+/.open-next/
+/.wrangler/
 
 # TypeScript
 *.tsbuildinfo

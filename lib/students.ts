@@ -30,20 +30,24 @@ const STUDENTS_TXT_PATH = path.join(process.cwd(), "students.txt");
 
 function resolveAvatarPath(rawAvatar: string): string {
   const clean = rawAvatar.trim() || "/assets/student1.png";
-  const publicDir = path.join(process.cwd(), "public");
-  const candidate = path.join(publicDir, clean.replace(/^\/+/, ""));
+  try {
+    const publicDir = path.join(process.cwd(), "public");
+    const candidate = path.join(publicDir, clean.replace(/^\/+/, ""));
 
-  if (fs.existsSync(candidate)) {
-    return clean;
-  }
-
-  const parsed = path.parse(clean);
-  for (const ext of [".png", ".jpg", ".jpeg", ".webp"]) {
-    const altRel = `${parsed.dir}/${parsed.name}${ext}`;
-    const altAbs = path.join(publicDir, altRel.replace(/^\/+/, ""));
-    if (fs.existsSync(altAbs)) {
-      return altRel;
+    if (fs.existsSync(candidate)) {
+      return clean;
     }
+
+    const parsed = path.parse(clean);
+    for (const ext of [".png", ".jpg", ".jpeg", ".webp"]) {
+      const altRel = `${parsed.dir}/${parsed.name}${ext}`;
+      const altAbs = path.join(publicDir, altRel.replace(/^\/+/, ""));
+      if (fs.existsSync(altAbs)) {
+        return altRel;
+      }
+    }
+  } catch {
+    // On Cloudflare Workers (workerd), public assets are served via ASSETS binding
   }
 
   return clean;
