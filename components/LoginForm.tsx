@@ -323,7 +323,6 @@ export default function LoginForm({
                     id="dob"
                     name="dob"
                     type={showDob ? "text" : "password"}
-                    inputMode="numeric"
                     autoComplete="current-password"
                     required
                     value={dob}
