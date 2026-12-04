@@ -1,0 +1,310 @@
+[
+  {
+    "id": "student-1",
+    "registerNo": "24IT0169",
+    "dob": "07/10/2006",
+    "name": "SURENDHAR R",
+    "programme": "B.Tech IT",
+    "batch": "2024 - 2028",
+    "semester": 5,
+    "examSession": "NOV / DEC 2026",
+    "avatar": "/assets/student1.png",
+    "results": [
+      {
+        "sno": 1,
+        "sem": 5,
+        "subjCode": "ES4501",
+        "subjectName": "Employability Enhancement Skills - V",
+        "grade": "O",
+        "result": "PASS"
+      },
+      {
+        "sno": 2,
+        "sem": 5,
+        "subjCode": "ES4502",
+        "subjectName": "Competitive Programming - I",
+        "grade": "A+",
+        "result": "PASS"
+      },
+      {
+        "sno": 3,
+        "sem": 5,
+        "subjCode": "IT4501",
+        "subjectName": "Networking Routing, Switching and Internet Protocol",
+        "grade": "A",
+        "result": "PASS"
+      },
+      {
+        "sno": 4,
+        "sem": 5,
+        "subjCode": "IT4502",
+        "subjectName": "Embedded Programming",
+        "grade": "B+",
+        "result": "PASS"
+      },
+      {
+        "sno": 5,
+        "sem": 5,
+        "subjCode": "IT4503",
+        "subjectName": "Data Analysis and Visualisation",
+        "grade": "F",
+        "result": "FAIL"
+      },
+      {
+        "sno": 6,
+        "sem": 5,
+        "subjCode": "IT4504",
+        "subjectName": "Mobile Application Development",
+        "grade": "A",
+        "result": "PASS"
+      },
+      {
+        "sno": 7,
+        "sem": 5,
+        "subjCode": "IT4V43",
+        "subjectName": "Machine Learning Operations",
+        "grade": "A+",
+        "result": "PASS"
+      },
+      {
+        "sno": 8,
+        "sem": 5,
+        "subjCode": "IT4V48",
+        "subjectName": "Gen AI and Large Language Models",
+        "grade": "O",
+        "result": "PASS"
+      }
+    ]
+  },
+  {
+    "id": "student-2",
+    "registerNo": "24IT0097",
+    "dob": "13/11/2006",
+    "name": "MUGILAN R",
+    "programme": "B.Tech IT",
+    "batch": "2024 - 2028",
+    "semester": 5,
+    "examSession": "NOV / DEC 2026",
+    "avatar": "/assets/student2.jpg",
+    "results": [
+      {
+        "sno": 1,
+        "sem": 5,
+        "subjCode": "ES4501",
+        "subjectName": "Employability Enhancement Skills - V",
+        "grade": "O",
+        "result": "PASS"
+      },
+      {
+        "sno": 2,
+        "sem": 5,
+        "subjCode": "ES4502",
+        "subjectName": "Competitive Programming - I",
+        "grade": "O",
+        "result": "PASS"
+      },
+      {
+        "sno": 3,
+        "sem": 5,
+        "subjCode": "IT4501",
+        "subjectName": "Networking Routing, Switching and Internet Protocol",
+        "grade": "A+",
+        "result": "PASS"
+      },
+      {
+        "sno": 4,
+        "sem": 5,
+        "subjCode": "IT4502",
+        "subjectName": "Embedded Programming",
+        "grade": "A",
+        "result": "PASS"
+      },
+      {
+        "sno": 5,
+        "sem": 5,
+        "subjCode": "IT4503",
+        "subjectName": "Data Analysis and Visualisation",
+        "grade": "O",
+        "result": "PASS"
+      },
+      {
+        "sno": 6,
+        "sem": 5,
+        "subjCode": "IT4504",
+        "subjectName": "Mobile Application Development",
+        "grade": "A+",
+        "result": "PASS"
+      },
+      {
+        "sno": 7,
+        "sem": 5,
+        "subjCode": "IT4V43",
+        "subjectName": "Machine Learning Operations",
+        "grade": "A",
+        "result": "PASS"
+      },
+      {
+        "sno": 8,
+        "sem": 5,
+        "subjCode": "IT4V48",
+        "subjectName": "Gen AI and Large Language Models",
+        "grade": "O",
+        "result": "PASS"
+      }
+    ]
+  },
+  {
+    "id": "student-3",
+    "registerNo": "24IT0098",
+    "dob": "16/10/2006",
+    "name": "MUGUNTHAN A",
+    "programme": "B.Tech IT",
+    "batch": "2024 - 2028",
+    "semester": 5,
+    "examSession": "NOV / DEC 2026",
+    "avatar": "/assets/student3.jpg",
+    "results": [
+      {
+        "sno": 1,
+        "sem": 5,
+        "subjCode": "ES4501",
+        "subjectName": "Employability Enhancement Skills - V",
+        "grade": "A+",
+        "result": "PASS"
+      },
+      {
+        "sno": 2,
+        "sem": 5,
+        "subjCode": "ES4502",
+        "subjectName": "Competitive Programming - I",
+        "grade": "A",
+        "result": "PASS"
+      },
+      {
+        "sno": 3,
+        "sem": 5,
+        "subjCode": "IT4501",
+        "subjectName": "Networking Routing, Switching and Internet Protocol",
+        "grade": "F",
+        "result": "FAIL"
+      },
+      {
+        "sno": 4,
+        "sem": 5,
+        "subjCode": "IT4502",
+        "subjectName": "Embedded Programming",
+        "grade": "O",
+        "result": "PASS"
+      },
+      {
+        "sno": 5,
+        "sem": 5,
+        "subjCode": "IT4503",
+        "subjectName": "Data Analysis and Visualisation",
+        "grade": "B+",
+        "result": "PASS"
+      },
+      {
+        "sno": 6,
+        "sem": 5,
+        "subjCode": "IT4504",
+        "subjectName": "Mobile Application Development",
+        "grade": "A",
+        "result": "PASS"
+      },
+      {
+        "sno": 7,
+        "sem": 5,
+        "subjCode": "IT4V43",
+        "subjectName": "Machine Learning Operations",
+        "grade": "A",
+        "result": "PASS"
+      },
+      {
+        "sno": 8,
+        "sem": 5,
+        "subjCode": "IT4V48",
+        "subjectName": "Gen AI and Large Language Models",
+        "grade": "F",
+        "result": "FAIL"
+      }
+    ]
+  },
+  {
+    "id": "student-4",
+    "registerNo": "24IT0133",
+    "dob": "15/12/2006",
+    "name": "RUBESH J",
+    "programme": "B.Tech IT",
+    "batch": "2024 - 2028",
+    "semester": 5,
+    "examSession": "NOV / DEC 2026",
+    "avatar": "/assets/student4.png",
+    "results": [
+      {
+        "sno": 1,
+        "sem": 5,
+        "subjCode": "ES4501",
+        "subjectName": "Employability Enhancement Skills - V",
+        "grade": "O",
+        "result": "PASS"
+      },
+      {
+        "sno": 2,
+        "sem": 5,
+        "subjCode": "ES4502",
+        "subjectName": "Competitive Programming - I",
+        "grade": "A+",
+        "result": "PASS"
+      },
+      {
+        "sno": 3,
+        "sem": 5,
+        "subjCode": "IT4501",
+        "subjectName": "Networking Routing, Switching and Internet Protocol",
+        "grade": "A",
+        "result": "PASS"
+      },
+      {
+        "sno": 4,
+        "sem": 5,
+        "subjCode": "IT4502",
+        "subjectName": "Embedded Programming",
+        "grade": "F",
+        "result": "FAIL"
+      },
+      {
+        "sno": 5,
+        "sem": 5,
+        "subjCode": "IT4503",
+        "subjectName": "Data Analysis and Visualisation",
+        "grade": "O",
+        "result": "PASS"
+      },
+      {
+        "sno": 6,
+        "sem": 5,
+        "subjCode": "IT4504",
+        "subjectName": "Mobile Application Development",
+        "grade": "A+",
+        "result": "PASS"
+      },
+      {
+        "sno": 7,
+        "sem": 5,
+        "subjCode": "IT4V43",
+        "subjectName": "Machine Learning Operations",
+        "grade": "F",
+        "result": "FAIL"
+      },
+      {
+        "sno": 8,
+        "sem": 5,
+        "subjCode": "IT4V48",
+        "subjectName": "Gen AI and Large Language Models",
+        "grade": "O",
+        "result": "PASS"
+      }
+    ]
+  }
+]

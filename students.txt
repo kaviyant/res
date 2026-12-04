@@ -1,0 +1,100 @@
+# ==============================================================================
+# CHENNAI INSTITUTE OF TECHNOLOGY - STUDENT RESULTS DATA FILE
+# ==============================================================================
+# Edit any student's details, DOB, photo path, subject grade, or result below.
+# Save this file and refresh the portal page in your browser to see changes.
+#
+# Login Credentials:
+#   Roll Number (RegisterNo) + DOB as password (format: DD/MM/YYYY, e.g. 15/12/2006)
+#
+# Student Photos (located in public/assets/):
+#   /assets/student1.png
+#   /assets/student2.jpg
+#   /assets/student3.jpg
+#   /assets/student4.png
+#
+# Subject Line Format (separate each column with | ):
+#   S.No | Sem | Subj.Code | Subject Name | Grade | Result
+#
+# Separate each student block with a line containing: ---
+# ==============================================================================
+
+ID: student-1
+RegisterNo: 24IT0169
+DOB: 07/10/2006
+Name: SURENDHAR R
+Programme: B.Tech IT
+Batch: 2024 - 2028
+Semester: 5
+ExamSession: NOV / DEC 2026
+Photo: /assets/student1.png
+Subjects:
+1 | 5 | ES4501 | Employability Enhancement Skills - V | O | PASS
+2 | 5 | ES4502 | Competitive Programming - I | A+ | PASS
+3 | 5 | IT4501 | Networking Routing, Switching and Internet Protocol | A | PASS
+4 | 5 | IT4502 | Embedded Programming | B+ | PASS
+5 | 5 | IT4503 | Data Analysis and Visualisation | F | FAIL
+6 | 5 | IT4504 | Mobile Application Development | A | PASS
+7 | 5 | IT4V43 | Machine Learning Operations | A+ | PASS
+8 | 5 | IT4V48 | Gen AI and Large Language Models | O | PASS
+---
+
+ID: student-2
+RegisterNo: 24IT0097
+DOB: 13/11/2006
+Name: MUGILAN R
+Programme: B.Tech IT
+Batch: 2024 - 2028
+Semester: 5
+ExamSession: NOV / DEC 2026
+Photo: /assets/student2.jpg
+Subjects:
+1 | 5 | ES4501 | Employability Enhancement Skills - V | O | PASS
+2 | 5 | ES4502 | Competitive Programming - I | O | PASS
+3 | 5 | IT4501 | Networking Routing, Switching and Internet Protocol | A+ | PASS
+4 | 5 | IT4502 | Embedded Programming | A | PASS
+5 | 5 | IT4503 | Data Analysis and Visualisation | O | PASS
+6 | 5 | IT4504 | Mobile Application Development | A+ | PASS
+7 | 5 | IT4V43 | Machine Learning Operations | A | PASS
+8 | 5 | IT4V48 | Gen AI and Large Language Models | O | PASS
+---
+
+ID: student-3
+RegisterNo: 24IT0098
+DOB: 16/10/2006
+Name: MUGUNTHAN A
+Programme: B.Tech IT
+Batch: 2024 - 2028
+Semester: 5
+ExamSession: NOV / DEC 2026
+Photo: /assets/student3.jpg
+Subjects:
+1 | 5 | ES4501 | Employability Enhancement Skills - V | A+ | PASS
+2 | 5 | ES4502 | Competitive Programming - I | A | PASS
+3 | 5 | IT4501 | Networking Routing, Switching and Internet Protocol | F | FAIL
+4 | 5 | IT4502 | Embedded Programming | O | PASS
+5 | 5 | IT4503 | Data Analysis and Visualisation | B+ | PASS
+6 | 5 | IT4504 | Mobile Application Development | A | PASS
+7 | 5 | IT4V43 | Machine Learning Operations | A | PASS
+8 | 5 | IT4V48 | Gen AI and Large Language Models | F | FAIL
+---
+
+ID: student-4
+RegisterNo: 24IT0133
+DOB: 15/12/2006
+Name: RUBESH J
+Programme: B.Tech IT
+Batch: 2024 - 2028
+Semester: 5
+ExamSession: NOV / DEC 2026
+Photo: /assets/student4.png
+Subjects:
+1 | 5 | ES4501 | Employability Enhancement Skills - V | O | PASS
+2 | 5 | ES4502 | Competitive Programming - I | A+ | PASS
+3 | 5 | IT4501 | Networking Routing, Switching and Internet Protocol | A | PASS
+4 | 5 | IT4502 | Embedded Programming | F | FAIL
+5 | 5 | IT4503 | Data Analysis and Visualisation | O | PASS
+6 | 5 | IT4504 | Mobile Application Development | A+ | PASS
+7 | 5 | IT4V43 | Machine Learning Operations | F | FAIL
+8 | 5 | IT4V48 | Gen AI and Large Language Models | O | PASS
+---
